@@ -1,0 +1,126 @@
+[
+  {
+    "id": "q1",
+    "title": "Solve 3 DSA Problems",
+    "description": "Practice data structures",
+    "type": "daily",
+    "xpReward": 50,
+    "maxProgress": 3,
+    "icon": "💻",
+    "category": "coding",
+    "problems": [
+      {
+        "id": "p1",
+        "title": "Two Sum",
+        "platform": "leetcode",
+        "url": "https://leetcode.com/problems/two-sum/",
+        "difficulty": "Easy",
+        "topic": "Arrays"
+      },
+      {
+        "id": "p2",
+        "title": "Valid Parentheses",
+        "platform": "leetcode",
+        "url": "https://leetcode.com/problems/valid-parentheses/",
+        "difficulty": "Easy",
+        "topic": "Stacks"
+      },
+      {
+        "id": "p3",
+        "title": "Reverse Linked List",
+        "platform": "leetcode",
+        "url": "https://leetcode.com/problems/reverse-linked-list/",
+        "difficulty": "Easy",
+        "topic": "Linked Lists"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "title": "Complete HTML Tutorial",
+    "description": "Finish the HTML basics module",
+    "type": "daily",
+    "xpReward": 75,
+    "maxProgress": 1,
+    "icon": "📖",
+    "category": "learning",
+    "problems": [
+      {
+        "id": "p4",
+        "title": "HTML Basics — Build a Simple Page",
+        "platform": "freecodecamp",
+        "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-1",
+        "difficulty": "Beginner",
+        "topic": "HTML"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "title": "Build a Mini Project",
+    "description": "Create a small project",
+    "type": "daily",
+    "xpReward": 100,
+    "maxProgress": 1,
+    "icon": "🚀",
+    "category": "project",
+    "problems": [
+      {
+        "id": "p5",
+        "title": "Build a Calculator App",
+        "platform": "codingninjas",
+        "url": "https://www.naukri.com/code360/problems/calculator_1266131",
+        "difficulty": "Easy",
+        "topic": "JavaScript"
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "title": "Review 2 Pull Requests",
+    "description": "Help peers with code review",
+    "type": "daily",
+    "xpReward": 40,
+    "maxProgress": 2,
+    "icon": "👀",
+    "category": "social",
+    "problems": [
+      {
+        "id": "p6",
+        "title": "Review: Fix Navbar Responsiveness",
+        "platform": "github",
+        "url": "https://github.com/firstcontributions/first-contributions/pulls",
+        "difficulty": "Beginner",
+        "topic": "Code Review"
+      },
+      {
+        "id": "p7",
+        "title": "Review: Add Dark Mode Toggle",
+        "platform": "github",
+        "url": "https://github.com/firstcontributions/first-contributions/pulls",
+        "difficulty": "Beginner",
+        "topic": "Code Review"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "title": "Read Documentation",
+    "description": "Read React docs for 15 min",
+    "type": "daily",
+    "xpReward": 30,
+    "maxProgress": 1,
+    "icon": "📚",
+    "category": "learning",
+    "problems": [
+      {
+        "id": "p8",
+        "title": "React — Thinking in React",
+        "platform": "docs",
+        "url": "https://react.dev/learn/thinking-in-react",
+        "difficulty": "Beginner",
+        "topic": "React"
+      }
+    ]
+  }
+]
